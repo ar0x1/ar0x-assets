@@ -1,0 +1,51 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"Cursors\256116"
+
+[Scheme.Cur]
+Living Aquarium Cursor Pointer_32-48-64.ani
+02 Help Select_32-48-64.ani
+Living Aquarium - Working in Background_32-48-64.ani
+Living Aquarium - Busy_32-48-64.ani
+05 Precision Select_32-48-64.ani
+Living Aquarium - Text Select_32-48-64.ani
+07 Handwriting_32-48-64.ani
+08 Unavailable_32-48-64.ani
+09 Vertical Resize_32-48-64.ani
+10 Horizontal Resize_32-48-64.ani
+11 Diagonal Resize NW-SE_32-48-64.ani
+12 Diagonal Resize NE-SW_32-48-64.ani
+13 Move_32-48-64.ani
+14 Alternate Select_32-48-64.ani
+Living Aquarium - Link Select_32-48-64.ani
+16 Location Select_32-48-64.ani
+17 Person Select_32-48-64.ani
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors","Arrow",,"%10%\Cursors\256116\Living Aquarium Cursor Pointer_32-48-64.ani"
+HKCU,"Control Panel\Cursors","Help",,"%10%\Cursors\256116\02 Help Select_32-48-64.ani"
+HKCU,"Control Panel\Cursors","AppStarting",,"%10%\Cursors\256116\Living Aquarium - Working in Background_32-48-64.ani"
+HKCU,"Control Panel\Cursors","Wait",,"%10%\Cursors\256116\Living Aquarium - Busy_32-48-64.ani"
+HKCU,"Control Panel\Cursors","Crosshair",,"%10%\Cursors\256116\05 Precision Select_32-48-64.ani"
+HKCU,"Control Panel\Cursors","IBeam",,"%10%\Cursors\256116\Living Aquarium - Text Select_32-48-64.ani"
+HKCU,"Control Panel\Cursors","NWPen",,"%10%\Cursors\256116\07 Handwriting_32-48-64.ani"
+HKCU,"Control Panel\Cursors","No",,"%10%\Cursors\256116\08 Unavailable_32-48-64.ani"
+HKCU,"Control Panel\Cursors","SizeNS",,"%10%\Cursors\256116\09 Vertical Resize_32-48-64.ani"
+HKCU,"Control Panel\Cursors","SizeWE",,"%10%\Cursors\256116\10 Horizontal Resize_32-48-64.ani"
+HKCU,"Control Panel\Cursors","SizeNWSE",,"%10%\Cursors\256116\11 Diagonal Resize NW-SE_32-48-64.ani"
+HKCU,"Control Panel\Cursors","SizeNESW",,"%10%\Cursors\256116\12 Diagonal Resize NE-SW_32-48-64.ani"
+HKCU,"Control Panel\Cursors","SizeAll",,"%10%\Cursors\256116\13 Move_32-48-64.ani"
+HKCU,"Control Panel\Cursors","UpArrow",,"%10%\Cursors\256116\14 Alternate Select_32-48-64.ani"
+HKCU,"Control Panel\Cursors","Hand",,"%10%\Cursors\256116\Living Aquarium - Link Select_32-48-64.ani"
+HKCU,"Control Panel\Cursors","Pin",,"%10%\Cursors\256116\16 Location Select_32-48-64.ani"
+HKCU,"Control Panel\Cursors","Person",,"%10%\Cursors\256116\17 Person Select_32-48-64.ani"
+; The scheme: its name becomes the current scheme (the key's default value,
+; an empty value name), and it lists its cursors in the Pointers tab's order
+HKCU,"Control Panel\Cursors",,,"Living Aquarium Cursor Set 256116"
+HKCU,"Control Panel\Cursors\Schemes","Living Aquarium Cursor Set 256116",,"%10%\Cursors\256116\Living Aquarium Cursor Pointer_32-48-64.ani,%10%\Cursors\256116\02 Help Select_32-48-64.ani,%10%\Cursors\256116\Living Aquarium - Working in Background_32-48-64.ani,%10%\Cursors\256116\Living Aquarium - Busy_32-48-64.ani,%10%\Cursors\256116\05 Precision Select_32-48-64.ani,%10%\Cursors\256116\Living Aquarium - Text Select_32-48-64.ani,%10%\Cursors\256116\07 Handwriting_32-48-64.ani,%10%\Cursors\256116\08 Unavailable_32-48-64.ani,%10%\Cursors\256116\09 Vertical Resize_32-48-64.ani,%10%\Cursors\256116\10 Horizontal Resize_32-48-64.ani,%10%\Cursors\256116\11 Diagonal Resize NW-SE_32-48-64.ani,%10%\Cursors\256116\12 Diagonal Resize NE-SW_32-48-64.ani,%10%\Cursors\256116\13 Move_32-48-64.ani,%10%\Cursors\256116\14 Alternate Select_32-48-64.ani,%10%\Cursors\256116\Living Aquarium - Link Select_32-48-64.ani,%10%\Cursors\256116\16 Location Select_32-48-64.ani,%10%\Cursors\256116\17 Person Select_32-48-64.ani"
